@@ -1,4 +1,4 @@
-[Gitbook](https://www.gitbook.com/@s40523125)
+[Gitbook](https://legacy.gitbook.com/book/s40523125/cd2018/details)
 
 **Knowledge**
 
