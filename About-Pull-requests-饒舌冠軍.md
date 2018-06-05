@@ -1,4 +1,4 @@
-關於協同，我們使用了Pull requests
+關於協同，我們使用了`Pull requests`
 
 大致上分為，`被Fork者`以及`Fork者`
 
