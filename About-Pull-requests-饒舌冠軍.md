@@ -1,3 +1,5 @@
+> [了解 GitHub 的 fork 與 pull request 版控流程](https://ithelp.ithome.com.tw/articles/10140305)
+
 關於協同，我們使用了`Pull requests`
 
 大致上分為，`被Fork者`以及`Fork者`
@@ -11,3 +13,4 @@
 以上網址，s40523127為欲`推送者`(Fork者)，s40523125為`被推送者`(被Fork者)。
 
 將順序反之，即可檢視`被Fork者`的檔案更新以及拉入`Fork者`。
+
